@@ -1,0 +1,105 @@
+@import url(https://fonts.google.com/specimen/Poppins);
+
+body {
+    font-family:'Poppins', sans-serif
+}
+
+h4 {
+    color: hsl(234, 12%, 34%);
+}
+
+p {
+    color: hsl(212, 6%, 44%);
+}
+
+
+.divs {
+    display:flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+.middle {
+    display: flex;
+    flex-direction: column;
+}
+
+.text {
+    margin: auto;
+    width: 500px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-bottom: 30px;
+    /* min-height: 100vh; */
+}
+
+.icons {
+    /* padding: 10px; */
+    padding-bottom: 30px;
+}
+
+.cyan {
+    /* background-color: hsl(180, 62%, 55%); */
+    border-top: hsl(180, 62%, 55%) 5px solid;
+    border-radius: 5px;
+    box-shadow: 5px 5px 15px hsl(212, 6%, 44%,25%);
+    padding: 10px 20px;
+    margin: 10px;
+    width: 300px;
+    height: 200px;
+}
+
+.red {
+    /* background-color: hsl(0, 78%, 62%); */
+    border-top: hsl(0, 78%, 62%) 5px solid;
+    border-radius: 5px;
+    box-shadow: 5px 5px 15px hsl(212, 6%, 44%,25%);
+    padding: 10px 20px;
+    margin: 10px;
+    width: 300px;
+    height: 200px;
+}
+
+.orange {
+    /* background-color: hsl(34, 97%, 64%); */
+    border-top: hsl(34, 97%, 64%) 5px solid;
+    border-radius: 5px;
+    box-shadow: 5px 5px 15px hsl(212, 6%, 44%,25%);
+    padding: 10px 20px;
+    margin: 10px;
+    width: 300px;
+    height: 200px;
+}
+
+.blue {
+    /* background-color: hsl(212, 86%, 64%); */
+    border-top: hsl(212, 86%, 64%) 5px solid;
+    border-radius: 5px;
+    box-shadow: 5px 5px 15px hsl(212, 6%, 44%,25%);
+    padding: 10px 20px;
+    margin: 10px;
+    width: 300px;
+    height: 200px;
+}
+
+.attribution {
+    font-size: 0.6875rem;
+    text-align: center;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
+
+@media (max-width: 600px) {
+    .divs {
+        flex-direction: column;
+        margin: auto;
+    }
+
+    .text {
+        max-width: 100%;
+    }
+}
