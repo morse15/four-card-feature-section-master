@@ -4,6 +4,10 @@ body {
     font-family:'Poppins', sans-serif
 }
 
+h1 {
+    line-height: 0;
+}
+
 h4 {
     color: hsl(234, 12%, 34%);
 }
@@ -12,6 +16,20 @@ p {
     color: hsl(212, 6%, 44%);
 }
 
+img {
+    width: 50px;
+}
+
+.h1One {
+    color: hsl(212, 6%, 44%); 
+    padding-top: 50px; 
+    padding-bottom: 10px;
+}
+
+.h1Two {
+    color: hsl(234, 12%, 34%); 
+    margin: 0;
+}
 
 .divs {
     display:flex;
@@ -26,25 +44,34 @@ p {
 }
 
 .text {
+    /* background-color: antiquewhite; */
     margin: auto;
     width: 500px;
+    height: 150px;
     justify-content: center;
     align-items: center;
     text-align: center;
-    padding-bottom: 30px;
+    padding-bottom: 70px;
     /* min-height: 100vh; */
 }
 
 .icons {
     /* padding: 10px; */
+    /* background-color: darkseagreen; */
+    align-self: end;
     padding-bottom: 30px;
+    width: 65px;
 }
 
 .cyan {
     /* background-color: hsl(180, 62%, 55%); */
+    display: flex;
+    flex-direction: column;
     border-top: hsl(180, 62%, 55%) 5px solid;
     border-radius: 5px;
-    box-shadow: 5px 5px 15px hsl(212, 6%, 44%,25%);
+    box-shadow: 5px 5px 15px hsl(212, 6%, 44%,25%),
+    5px 5px 15px hsl(212, 6%, 44%,25%),
+    5px 5px 15px hsl(212, 6%, 44%,25%);
     padding: 10px 20px;
     margin: 10px;
     width: 300px;
@@ -53,9 +80,13 @@ p {
 
 .red {
     /* background-color: hsl(0, 78%, 62%); */
+    display: flex;
+    flex-direction: column;
     border-top: hsl(0, 78%, 62%) 5px solid;
     border-radius: 5px;
-    box-shadow: 5px 5px 15px hsl(212, 6%, 44%,25%);
+    box-shadow: 5px 5px 15px hsl(212, 6%, 44%,25%),
+    5px 5px 15px hsl(212, 6%, 44%,25%),
+    5px 5px 15px hsl(212, 6%, 44%,25%);
     padding: 10px 20px;
     margin: 10px;
     width: 300px;
@@ -64,9 +95,13 @@ p {
 
 .orange {
     /* background-color: hsl(34, 97%, 64%); */
+    display: flex;
+    flex-direction: column;
     border-top: hsl(34, 97%, 64%) 5px solid;
     border-radius: 5px;
-    box-shadow: 5px 5px 15px hsl(212, 6%, 44%,25%);
+    box-shadow: 5px 5px 15px hsl(212, 6%, 44%,25%),
+    5px 5px 15px hsl(212, 6%, 44%,25%),
+    5px 5px 15px hsl(212, 6%, 44%,25%);
     padding: 10px 20px;
     margin: 10px;
     width: 300px;
@@ -75,9 +110,13 @@ p {
 
 .blue {
     /* background-color: hsl(212, 86%, 64%); */
+    display: flex;
+    flex-direction: column;
     border-top: hsl(212, 86%, 64%) 5px solid;
     border-radius: 5px;
-    box-shadow: 5px 5px 15px hsl(212, 6%, 44%,25%);
+    box-shadow: 5px 5px 15px hsl(212, 6%, 44%,25%),
+    5px 5px 15px hsl(212, 6%, 44%,25%),
+    5px 5px 15px hsl(212, 6%, 44%,25%);
     padding: 10px 20px;
     margin: 10px;
     width: 300px;
@@ -99,7 +138,18 @@ p {
         margin: auto;
     }
 
+    h1 {
+        line-height: 0.9;
+        margin-bottom: 5px;
+    }
+
     .text {
         max-width: 100%;
+        max-height: 50%;
+    }
+
+    .h1One {
+        padding-top: 0px;
+        padding-bottom: 0px;
     }
 }
